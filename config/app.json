@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Tse",
+  "packageName": "com.web2apk.tseqjb6",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "location",
+    "file_manager",
+    "wifi_state"
+  ]
 }
